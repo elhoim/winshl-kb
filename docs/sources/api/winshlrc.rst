@@ -1,6 +1,14 @@
 winshlrc package
 ================
 
+Subpackages
+-----------
+
+.. toctree::
+   :maxdepth: 4
+
+   winshlrc.scripts
+
 Submodules
 ----------
 
