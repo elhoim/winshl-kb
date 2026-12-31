@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "winshlrc"
-version = "20261213"
+version = "20261231"
 description = "Windows Shell resources (winshlrc)"
 maintainers = [
     { name = "Joachim Metz", email = "joachim.metz@gmail.com" },
@@ -60,8 +60,13 @@ dependencies = [
     "libvslvm-python >= 20160109",
     "libwrc-python >= 20220104",
     "pytsk3 >= 20210419",
+]
+
+[project.optional-dependencies]
+all = [
     "xattr >= 0.7.2 ; platform_system != \"Windows\"",
 ]
+xattr = ["xattr >= 0.7.2 ; platform_system != \"Windows\""]
 
 [project.scripts]
 extract = "winshlrc.scripts.extract:Main"
